@@ -1,0 +1,7 @@
+locus	traits	chromosome	start_bp	end_bp	role
+P1L0136	BFT,LMD	7	95500001	99500000	primary_antagonistic_tradeoff
+P1L0025	BFT,LP	1	206188320	209500000	primary_synergistic_opportunity
+P1L0229	FCR,RFI	13	195500001	198500000	statistical_support
+P1L0022	BFT,LP	1	162500001	168500000	secondary
+P1L0055	BFT,LP	2	141500001	145500000	exploratory
+

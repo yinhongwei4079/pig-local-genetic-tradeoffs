@@ -1,0 +1,40 @@
+# Raw and controlled-access data
+data/
+inputs/private/
+*.bed
+*.bim
+*.fam
+*.vcf
+*.vcf.gz
+*.bcf
+*.h5
+*.hdf5
+*.npz
+*.rds
+*.RData
+
+# Large/intermediate outputs
+analysis/
+results/
+work/
+logs/
+publication_output/
+*.out
+*.err
+*.log
+*.xlsx
+*.docx
+*.pdf
+*.png
+*.tif
+*.tiff
+
+# Runtime files
+__pycache__/
+*.py[cod]
+.Rhistory
+.DS_Store
+Thumbs.db
+.conda/
+.venv/
+
