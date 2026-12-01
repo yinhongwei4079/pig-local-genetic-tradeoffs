@@ -19,13 +19,6 @@ The manuscript uses **prespecified** or **locked before external follow-up**. So
 
 Read [`docs/RUN_ORDER.md`](docs/RUN_ORDER.md) for the analysis sequence and [`docs/DATA_AVAILABILITY.md`](docs/DATA_AVAILABILITY.md) for the input manifest. Copy `config/config.template.sh` to a private working location, set paths for your installation and scheduler, and never commit provider-supplied or participant-level data.
 
-The manuscript builder reads two environment variables:
-
-```bash
-export P1_ANALYSIS_ROOT=/path/to/PigTradeoff_Project1/analysis
-export P1_OUTPUT_DIR=/path/to/publication_output
-```
-
 The project was developed for a SLURM-based Linux cluster. Core external tools used by the relevant modules are LAVA, LDSC, coloc, susieR, PLINK, GCTA and Beagle; exact tool invocations are retained in the scripts.
 
 ## Data and privacy
