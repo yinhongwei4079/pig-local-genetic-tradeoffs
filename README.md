@@ -10,7 +10,6 @@ The code is arranged in the same order as the Results rather than by development
 4. `04_skeletal_bridge` — prespecified skeletal follow-up, including the independent 439-pig rib and thoracolumbar-vertebra dataset.
 5. `05_molecular_qtl` — full PigGTEx eQTL/sQTL extraction, harmonisation, colocalisation and ABCD4 prioritisation.
 6. `06_sv_haplotype_sensitivity` — structural-variant, haplotype and recombination sensitivity analyses.
-7. `07_figures_tables_manuscript` — publication figures, tables and manuscript assembly.
 
 ## Terminology
 
@@ -25,7 +24,6 @@ The manuscript builder reads two environment variables:
 ```bash
 export P1_ANALYSIS_ROOT=/path/to/PigTradeoff_Project1/analysis
 export P1_OUTPUT_DIR=/path/to/publication_output
-python 07_figures_tables_manuscript/build_publication_package.py
 ```
 
 The project was developed for a SLURM-based Linux cluster. Core external tools used by the relevant modules are LAVA, LDSC, coloc, susieR, PLINK, GCTA and Beagle; exact tool invocations are retained in the scripts.
